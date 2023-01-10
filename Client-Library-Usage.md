@@ -19,8 +19,8 @@ renderConfig = {
 }
 
 
-asyncio.get_event_loop().run_until_complete(ToonControllerClient.requestRender(renderConfig))
-msg = json.loads(ToonControllerClient.response)
+asyncio.get_event_loop().run_until_complete(ToonSnapshotClient.requestRender(renderConfig))
+msg = json.loads(ToonSnapshotClient.response)
 ```
 
 Since ``msg`` returns a Dictionary, we can send and receive extra data to process. This is especially useful when wanting to perform some operation within the codebase.
